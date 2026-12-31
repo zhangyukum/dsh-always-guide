@@ -1,0 +1,7 @@
+- insert:
+    - id: always-guide
+      name: 'dsh-always-guide'
+      config:
+        dataDir: ''
+        maxTotalChars: 16000
+        enabled: true

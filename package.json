@@ -1,0 +1,62 @@
+{
+  "name": "dsh-always-guide",
+  "version": "0.1.0",
+  "description": "Always-on guidance for DeepSeek Harness (DSH): inject a user-configured set of standing instructions into every conversation, on every turn, read live from a single source of truth. 全对话常驻指导：把一份长期指导（或外部真源文件）注入每个对话的每一轮，改源即生效。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "screenshots.json",
+    "assets"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "always-guide",
+    "standing-instructions",
+    "system-prompt",
+    "injection",
+    "methodology",
+    "常驻指导",
+    "方法论"
+  ],
+  "license": "MIT",
+  "author": "煜坤仁兄",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhangyukum/dsh-always-guide"
+  },
+  "homepage": "https://github.com/zhangyukum/dsh-always-guide#readme",
+  "bugs": {
+    "url": "https://github.com/zhangyukum/dsh-always-guide/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.4.0-rc.1 <0.5.0-0",
+    "node": ">=18"
+  }
+}

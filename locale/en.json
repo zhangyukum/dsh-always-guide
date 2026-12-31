@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Always Guide · Standing guidance injected every turn",
+    "description": "Injects your standing guidance into every conversation, on every turn: a main guide plus optional external sources read live from a single source of truth (marker-range slicing, per-source and total budgets, explicit 'not injected' on missing files or markers). A collapsible Always Guide panel above the composer edits the main guide and manages sources; two read-only tools let you inspect what was actually injected. Changes apply on the next model step."
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+_tmp_always_guide_*/
+_tmp_*/
+_make_icon.py
+*.log
+market/*.tgz
+.DS_Store
