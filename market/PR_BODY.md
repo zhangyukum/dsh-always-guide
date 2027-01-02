@@ -1,13 +1,16 @@
 ## Add plugin: dsh-always-guide
 
 **Repo:** https://github.com/zhangyukum/dsh-always-guide
-**Release:** https://github.com/zhangyukum/dsh-always-guide/releases/tag/v0.1.0
+**Release:** https://github.com/zhangyukum/dsh-always-guide/releases/tag/v0.1.1
 **Category:** workflow
 
 ### 简介
 **常驻指导**：把你的方法论、纪律与偏好，变成每个对话每一轮的自动加载——一份真源，改源即生效，不再每次手动提醒。
 
-### 功能（v0.1.0）
+### v0.1.1 兼容性
+- 依赖声明 `inject` 增加 `webServer`，与面板路由所用宿主服务对齐（DSH 0.4.0-rc.1）。无行为/配置变更。
+
+### 功能（v0.1.1）
 - 系统提示常驻段 `always-guide`：主指导 + 外部注入源，每个对话每一轮自动注入（含子会话）；显式标注为非新用户消息，不覆盖更高优先级指令与红线
 - 外部注入源最多 20 个：只存路径 + 起止标记，每轮实时读取并切片；支持 `~` 与相对数据目录路径；单源 `maxChars` 200–12000，总预算 1000–32000，超限截断并标注
 - 缺省不注入；源文件缺失 / 标记缺失 / 内容为空时，系统提示显式写「未注入」及原因

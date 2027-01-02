@@ -1,6 +1,6 @@
 {
   "name": "dsh-always-guide",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Always-on guidance for DeepSeek Harness (DSH): inject a user-configured set of standing instructions into every conversation, on every turn, read live from a single source of truth. 全对话常驻指导：把一份长期指导（或外部真源文件）注入每个对话的每一轮，改源即生效。",
   "type": "module",
   "main": "index.js",

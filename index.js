@@ -1,4 +1,4 @@
-// dsh-always-guide v0.1.0 —— 全对话常驻指导（DeepSeek Harness 插件）
+// dsh-always-guide v0.1.1 —— 全对话常驻指导（DeepSeek Harness 插件）
 // 作用：把用户配置的「主指导」+ 可选的「外部真源」（实时读取、标记区间切片）注入每个对话的每一轮系统提示。
 // 原则：单一真源（外部源不复制内容）；未配置不注入；缺源/缺标记显式写「未注入」；写入前备份；不删除任何文件。
 import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync, copyFileSync, statSync } from 'node:fs'
@@ -6,9 +6,9 @@ import { join, basename, isAbsolute } from 'node:path'
 import { homedir } from 'node:os'
 
 export const name = 'dsh-always-guide'
-export const inject = ['tools', 'systemPrompt']
+export const inject = ['tools', 'systemPrompt', 'webServer']
 
-const VERSION = '0.1.0'
+const VERSION = '0.1.1'
 const UNSET_MARKER = '<!-- DSH_ALWAYS_GUIDE_UNSET -->'
 const DEFAULT_GUIDE = `${UNSET_MARKER}
 # 全对话常驻指导

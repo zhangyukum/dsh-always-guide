@@ -1,4 +1,4 @@
-// dsh-always-guide 冒烟测试（离线、零依赖；临时目录建在 workspace 的 _tmp_always_guide_*，不删除）
+﻿// dsh-always-guide 冒烟测试（离线、零依赖；临时目录建在 workspace 的 _tmp_always_guide_*，不删除）
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync, readdirSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
 import { tmpdir } from 'node:os'
@@ -199,7 +199,7 @@ render('session-final')
 const injLog = readFileSync(join(dataDir, '_inject.log'), 'utf8')
 ok(/RENDER sid=session-final/.test(injLog), '_inject.log 有本轮 RENDER 记录')
 const beatLog = readFileSync(join(dataDir, '_plugin_heartbeat.log'), 'utf8')
-ok(/APPLY version=0\.1\.0/.test(beatLog) && /SAVE guide/.test(beatLog) && /OK prompt section/.test(beatLog), '_plugin_heartbeat.log 有 APPLY/SAVE/OK prompt section 记录')
+ok(/APPLY version=0\.1\.1/.test(beatLog) && /SAVE guide/.test(beatLog) && /OK prompt section/.test(beatLog), '_plugin_heartbeat.log 有 APPLY/SAVE/OK prompt section 记录')
 
 // 16. 环境变量不污染：包内不写个人路径（静态扫描）
 const pkgSrc = readFileSync(join(process.cwd(), 'package.json'), 'utf8') + readFileSync(join(process.cwd(), 'index.js'), 'utf8')
